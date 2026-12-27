@@ -9,6 +9,7 @@ My daily LeetCode problem solving Journey
 | [0001-two-sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -73,4 +74,8 @@ My daily LeetCode problem solving Journey
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0876-middle-of-the-linked-list) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
