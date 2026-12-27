@@ -6,6 +6,7 @@ My daily LeetCode problem solving Journey
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -41,6 +42,7 @@ My daily LeetCode problem solving Journey
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
