@@ -9,6 +9,7 @@ My daily LeetCode problem solving Journey
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
 ## Two Pointers
 |  |
 | ------- |
@@ -27,4 +28,12 @@ My daily LeetCode problem solving Journey
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
+## Math
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
