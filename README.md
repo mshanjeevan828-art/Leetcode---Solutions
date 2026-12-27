@@ -13,6 +13,7 @@ My daily LeetCode problem solving Journey
 | [0217-contains-duplicate](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0845-longest-mountain-in-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -21,6 +22,7 @@ My daily LeetCode problem solving Journey
 | ------- |
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0845-longest-mountain-in-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -78,4 +80,9 @@ My daily LeetCode problem solving Journey
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0845-longest-mountain-in-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0845-longest-mountain-in-array) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
