@@ -10,6 +10,7 @@ My daily LeetCode problem solving Journey
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -20,6 +21,7 @@ My daily LeetCode problem solving Journey
 | ------- |
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Matrix
 |  |
 | ------- |
@@ -36,4 +38,12 @@ My daily LeetCode problem solving Journey
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
+## Hash Table
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
