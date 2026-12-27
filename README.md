@@ -9,6 +9,7 @@ My daily LeetCode problem solving Journey
 | [0001-two-sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0054-spiral-matrix) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -43,6 +44,7 @@ My daily LeetCode problem solving Journey
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0001-two-sum) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
