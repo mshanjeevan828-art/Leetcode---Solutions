@@ -5,15 +5,16 @@
 #         self.next = next
 class Solution:
     def removeElements(self, head, val):
-        dummy = ListNode(0)
-        dummy.next = head
 
-        curr = dummy
+        while head and head.val == val:
+            head = head.next
 
-        while curr.next:
+        curr = head
+
+        while curr and curr.next:
             if curr.next.val == val:
                 curr.next = curr.next.next
             else:
                 curr = curr.next
 
-        return dummy.next
+        return head
