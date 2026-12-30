@@ -78,6 +78,7 @@ My daily LeetCode problem solving Journey
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0203-remove-linked-list-elements](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
@@ -92,4 +93,8 @@ My daily LeetCode problem solving Journey
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0141-linked-list-cycle) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/mshanjeevan828-art/Leetcode---Solutions/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
